@@ -443,6 +443,16 @@ name {
   line-height: 22px;
 }
 
+.paper_authors {
+  color: #555555;
+}
+
+/* Keep each name together without pushing its comma onto the next line. */
+.paper_authors .wrap {
+  display: inline;
+  white-space: nowrap;
+}
+
 /* Paper authors only (exclude project/arxiv/video/code which have icons) */
 .paper_details a.wrap:not(:has(i)):not(:has(svg)) {
   color: #555555;
@@ -464,6 +474,7 @@ name {
   .paper_entry td {
     display: block;
     float: left;
+    max-width: calc(100% - 40px);
   }
 
   .paper_tb {
